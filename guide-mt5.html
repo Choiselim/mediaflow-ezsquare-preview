@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Google Analytics 4 (gtag.js) · ezs2mt5.com -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TT7TDPSQ0B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-TT7TDPSQ0B');
+</script>
+<title>MT5 설치·모의투자 가이드 | 이지스퀘어(EZ스퀘어) PC·모바일 시작 방법</title>
+<meta name="description" content="이지스퀘어(EZ스퀘어) MetaTrader 5(MT5) 설치와 모의투자 시작 방법 안내입니다. PC·모바일 설치, 차트 세팅, 0.01계약 주문과 손절 설정 5단계까지 순서대로 정리했습니다.">
+<meta name="keywords" content="이지스퀘어, EZ스퀘어, MetaTrader 5, MT5 설치, MT5 모바일, 해외선물 모의투자, 0.01계약 주문, 손절 설정">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0A0D12">
+<meta name="naver-site-verification" content="375033e7b5fef9a229f5b9000353939bc1637964" />
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAKG0lEQVR4nO2db4ilVR3HP7/z3J0/646uu6YtvXA3dHV7EaSRRQr1Iu1dglQQJaskWSKVuUaGgmFaUUiEZoIEpRWbRUIJJmhFBLJBhJHUVltpa6666za7M87Mc86vF+c5d+6MO3/uPWdmnplzPnBh5s6d5zn3fL/nd37n373CCrB5bJuuxHVzZ2L8qKS+ZrILFtFXl1RmiLpIEb0dxJhhoH8swreTQYxg+v2HIn57GUSbvgxQxG8//Wq0rJBRhF+fLKdLWDICFPHXL8vRblEDFPHXP0tpuKABivgbh8W07HsUUNhYnNIApfVvPBbS9HUGKOJvXE6lrVnqBYWNxXyNSw6QOV0DlNafD71alwiQOcUAmWOghP8cCZqXCJA5xQCZIyX8502JAJlTDJA5xQCZUwyQOcUAmVMMkDnFAJlTDJA5xQCZUwyQOcUAmVMMkDnFAJlTDJA5xQCZUwyQOcUAmVMMkDnFAJlTDJA5xQCZUwyQOcUAmVMMkDnFAJnTWesCFBZmE7Bb4C0i7EBwwD9UeUqVSfynfMYe6yoGaCEGcMDNRthbGUbEMCwwoYoF/uIcn7aOvyc41LcmBkj+rQfLYKG6WouyLEUo026BrcbwO2sZB/YAwyK8raq4Dbi2drjIe624AYTZRMPhhViL06jzw2X4vY0nYx2+fAdU+OFMzZNOqYFLjPDtSjjmHBcgnA38N/JeK2aAILxtHr3PV6xuy3PzygCzwg/RLhMIMN38fJ9zc55/2imHRbmwMhxHMQmygBUxQMWs8FsR3iVwsYFdImwDhlaxxh3CaQL3W8d+VTpADewA7qkMWwVsixwgAlPATdbxT/V1qXgT7xTYYQQFDqtyJIF1kxsgiH+WwDXG8AEjvElkTjRYzfqugW0iXKrKfqtI02rOFbi0U3FCtVVjYQucIcL5TjmkszWlwM3GsEWEYeChpluIJakBgvjvM8LtxnCuMZxUx3HtX/JUJqnxYX5i3vNW4H+qTCYygJBmWAZwEl9uf02hRtlXGd5fGYaAH1nHo067o4UYkhkgiP8xA3d0KqaBl9VRNX9bDhb/pkcQqkRJQmhRm+eXV/3zHeJnwypgUn2LjL1WSAA7eDPNoHzeGK6vDB3gUeu4zbpu1xBLEgOE8H6lEe7sVBxXxeEnMpaLBTaLYFX5tyqvquISvEMFRgWeaKKQa6rtb8Bjdc1WEawOnpQagXFgd5PfzBBnAsWL8qLCsMDdxnBVZTiuysNW+aqLbfNzif6MoBCGdovwSMfnpZblt3qa158mwh+c42vW8Wd9fchuM5eLcNcmw7D6uhjUAD53MjxgLV+yju9UwhVVxcvqqFX4PcqmxsgjIvxGHQ/OH970SbIu4BYjjInwapNpL5cQKV5S5QbreGkFMsTQP7t5z8FgYbT3etcY4YudimnVgVt/mB/ZJsL9tuZOq4whvNv4sP8GMRgRLhA/AgjR8sT0DA9GZgHRBnDAOwy8twlT/V5QgTERftyIvwm62W0qL5xqwmfQa4eIp8AXjOH6jul2ef1EvUCQ70wR7rGWe6xP7qZFuds6xpidwwivVXxi+2xbpoKvapKpQVHgGdVuqwqtM9VkUbhubH0F8YeAr1SGD1aGV5pyDyJ+SHpPF+HLteUBp1TNPaYUHh5g9NQv0QY4HXi7GCYHTKQEnzgd0VmB0qY5aQijnO0C36wMlxnDywNEvIDFG+o0EW6rLQ/1iB/qIcyYnsoGwdRrPgzcY2CHwBSDj6cdMNm8TQU+XgnvFMMkOlDL6r1uaLXfsI5DOthYPcwe7hK4r6rYY4SjkeJ3gCER9tWWnzbiz8/nIvO7ZRFtgPMRhkWYiQhXYaoTfHi92gjnGcNrTXiNweL71yescqgxaT8VG8S/WOBbnYqzRTgWIX4NDOONeOOM5fGe6em1INoA54gkmwEDXzHjCsdUmUpkAICpPksZFrNq4AoRvt4xDIlwIrLlj4owrcqNteXXypqKDwkMMNpUasrVvVGBEWaHWzHUwCjCUJ/ih/mMq41we6diqpk2HrRLCuKPq/JJaznQAvEh4TxAfATwLXQa+JNTTq/8ZFDsrBrASXW80JNjLEbvMO8WY7ghcpgHXuQtIrykyidqyzMtER8SGOAEqVp/mKqFz1jlDFsT3wGA4CdoTjS/L5Y1h0RsSOAuY/hQZTgaMcwDL/KYCM875TrrONgs8bZBfEhggOc1LltVmsWPposOSdqx7l9XhyD+mfhh3nuMH+PHVFCNX3D6q1Ouqy3P9dynLUQb4FlVTkb0jeArZYvOTdJS7xhazEohHO8UuM/4YV6s+DP4qd0/Osd11nGE9okPCc4FHFT4l/ObFQd5c2H16xzmiq6JHwsRxL9I4OFOxe6q//WM+YRNKE9bx17rOKLtFB8SGGAaeBLHKBK1sHKhrP7evNAXX26E73YqtkcO88C3/O1ieMo5rrWOYz3dWhtJshvqJw5eUdvdxNAPgs/2LzOGEXySFjZppHzM71KCKB81wr2dig7wWmRXZoGzxfCYs3yqdkww28fGlneliDZABTynyvedcqZI39mtwVf8LiN8tvJRpGZ2njvVQ+fd0wE3VX4Dy2SzlBsr/hYRvmdrrq8dk809B30vqxUNozeEhBA+AvygY3irGWxZ2OHXuH9hLT9zwn9QZhIMBMMo47D63bbdUzeV4aZOxYvOdVvdoIT1+d86xx3WdVtw78pmv+V9AXhtwLWLfkjyrWGhUncJPNSpeKMIx1X72hIGs/v3HHBCtVsZMQV0+Jb5iLXc2uz/3orwy46wuYlYMS2/lwlVhiXOsg6/Qvhza/mcTbPxczGSzASGVbdDCntrx72VsMdUvKK+6L2ngxajgu4O4lSHR8LK284eK42IEjaIp+xrtzTixxg2lPfN4su70kvjyaaCgwkOqvLhWrm1gisrwyZ8ywinXZaq8CBTqqzZ4TPzmZ4b+9VH6Z5RSFXJKcocyju1SklA0nMBwQTHgH3WsV8dHxHDJUY4K3LXUEyZxkTYpHOfGxXf3YT9920hdFnD69EAMJv4CHDAwQEcOyxcZITdAmcBFWmXkJdiBHi82U5tgKMKD1jlPFGmaJcBwJf3V03trHQOUL46NnPadCyusAYUA2ROMUDmFANkTjFA5hQDZE4xQOYUA2ROMUDmFANkTjFA5hQDZE4xQOYUA2ROMUDmFANkTjFA5hQDZE4xQOYUA2ROMUDmFANkTjFA5hQDZE4xQOYUA2SOmRg/2rajcYVVYmL8qJQIkDnFAJljwIeCtS5IYXUJmpcIkDnFAJnTNUDpBvKhV+sSATJnjgFKFNj4zNf4dRGgmGDjciptT9kFFBNsPBbStOQAmbOgAUoU2DgspuWiEaCYYP2zlIZLdgHFBOuX5WjXl7jlU0XXB/002r6SwBIN2k+/GvU9CigmaC+DaBMlZukS2kFMo0zWmosZVpdUkXhFwnkxw8qwEt3v/wHX/9nSKXdn0wAAAABJRU5ErkJggg==">
+<link rel="canonical" href="https://ezs2mt5.com/guide-mt5.html">
+<meta property="og:url" content="https://ezs2mt5.com/guide-mt5.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="이지스퀘어(EZ스퀘어)">
+<meta property="og:title" content="MT5 설치·모의투자 가이드 | 이지스퀘어(EZ스퀘어) PC·모바일 시작 방법">
+<meta property="og:description" content="이지스퀘어(EZ스퀘어) MetaTrader 5(MT5) 설치와 모의투자 시작 방법 안내입니다. PC·모바일 설치, 차트 세팅, 0.01계약 주문과 손절 설정 5단계까지 순서대로 정리했습니다.">
+<meta property="og:image" content="https://ezs2mt5.com/og-image.png?v=2">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="이지스퀘어(EZSQUARE) — 해외선물 정식 거래소 · MetaTrader 5">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MT5 설치·모의투자 가이드 | 이지스퀘어(EZ스퀘어) PC·모바일 시작 방법">
+<meta name="twitter:description" content="이지스퀘어(EZ스퀘어) MetaTrader 5(MT5) 설치와 모의투자 시작 방법 안내입니다. PC·모바일 설치, 차트 세팅, 0.01계약 주문과 손절 설정 5단계까지 순서대로 정리했습니다.">
+<meta name="twitter:image" content="https://ezs2mt5.com/og-image.png?v=2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ezs2mt5.com/guide-mt5.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://ezs2mt5.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "MT5 설치",
+          "item": "https://ezs2mt5.com/guide-mt5.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ezs2mt5.com/guide-mt5.html#article",
+      "headline": "이지스퀘어(EZ스퀘어) MT5 설치·모의투자 시작 가이드",
+      "description": "이지스퀘어(EZ스퀘어) MetaTrader 5(MT5) 설치와 모의투자 시작 방법 안내입니다. PC·모바일 설치, 차트 세팅, 0.01계약 주문과 손절 설정 5단계까지 순서대로 정리했습니다.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "author": {
+        "@type": "Organization",
+        "name": "이지스퀘어(EZ스퀘어)",
+        "alternateName": "EZSQUARE",
+        "url": "https://ezs2mt5.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "이지스퀘어(EZ스퀘어)",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ezs2mt5.com/og-image.png?v=2"
+        }
+      },
+      "image": "https://ezs2mt5.com/og-image.png?v=2",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ezs2mt5.com/guide-mt5.html"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "이지스퀘어(EZ스퀘어)",
+        "url": "https://ezs2mt5.com/"
+      }
+    }
+  ]
+}
+</script>
+<style>
+@font-face{font-family:"Pretendard";font-weight:45 920;font-style:normal;font-display:swap;src:url("pretendard-var.woff2") format("woff2")}
+:root{
+  --bg:#0A0D12; --bg2:#0C1016; --bg3:#0F141B;
+  --panel:#11161F;
+  --line:#1F262F; --line2:#2A3240; --line3:#3A4351;
+  --txt:#EDF1F6; --txt2:#C3CCD8; --mut:#8B95A4; --mut2:#656E7C;
+  --red:#E5372B; --red2:#FF4A3A;
+  --amber:#D8A64B;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:"Pretendard",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;font-size:15px;line-height:1.72;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4,p,figure{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+::selection{background:rgba(229,55,43,.3);color:#fff}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 28px}
+.num{font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:8px;font-weight:700;font-size:14px;letter-spacing:-.02em;padding:13px 24px;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:background .18s,border-color .18s,color .18s}
+.btn-primary{background:var(--red);color:#fff}
+.btn-primary:hover{background:#F04535}
+.btn-ghost{background:transparent;border-color:var(--line2);color:var(--txt2)}
+.btn-ghost:hover{background:rgba(255,255,255,.045);border-color:var(--line3);color:#fff}
+.btn-sm{padding:9px 16px;font-size:13px;border-radius:7px}
+a:focus-visible,summary:focus-visible{outline:2px solid #FF8A7E;outline-offset:2px}
+
+/* header */
+.gnav{position:sticky;top:0;z-index:60;background:rgba(10,13,18,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.gnav-in{display:flex;align-items:center;gap:22px;min-height:62px}
+.logo{display:flex;align-items:center;gap:9px;flex:0 0 auto}
+.logo-mark{height:24px;width:auto;flex:0 0 auto;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
+.logo-txt{font-size:14.5px;font-weight:700;letter-spacing:-.04em;color:#fff;white-space:nowrap}
+.logo-txt em{font-style:normal;color:var(--mut);font-weight:600;margin-left:5px;font-size:12px;letter-spacing:-.02em}
+.gnav-links{display:flex;gap:2px;margin-left:auto}
+.gnav-links a{padding:8px 11px;font-size:13.5px;color:var(--txt2);font-weight:500;border-radius:6px;letter-spacing:-.02em;white-space:nowrap;transition:.16s}
+.gnav-links a:hover{color:#fff;background:rgba(255,255,255,.05)}
+.gnav-links a.on{color:#fff;font-weight:700;background:rgba(229,55,43,.12);box-shadow:inset 0 0 0 1px rgba(229,55,43,.35)}
+.gnav .btn{flex:0 0 auto}
+
+/* breadcrumb */
+.crumb{padding-top:18px;display:flex;align-items:center;gap:7px;font-size:12px;color:var(--mut2);letter-spacing:-.01em}
+.crumb a{color:var(--mut)}
+.crumb a:hover{color:#fff}
+.crumb span{color:#3A4351}
+.crumb strong{color:var(--txt2);font-weight:600}
+
+/* hero */
+.ghero{position:relative;margin-top:16px;padding:36px 0 42px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(180deg,#0C1016 0%,var(--bg) 100%);overflow:hidden;isolation:isolate}
+.ghero::before{content:"";position:absolute;top:-180px;right:-100px;width:560px;height:460px;background:radial-gradient(50% 50% at 50% 50%,rgba(229,55,43,.10),transparent 70%);pointer-events:none;z-index:-1}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:600;color:var(--txt2);letter-spacing:-.01em}
+.kicker::before{content:"";width:22px;height:2px;background:var(--red);flex:0 0 auto}
+.ghero h1{margin:16px 0 0;font-size:clamp(28px,3.5vw,42px);line-height:1.24;letter-spacing:-.05em;font-weight:800;color:#fff;max-width:900px}
+.ghero h1 em{font-style:normal;color:var(--red2)}
+.ghero .lede{margin-top:16px;max-width:780px;font-size:15px;color:var(--mut);line-height:1.82}
+.gmeta{display:flex;flex-wrap:wrap;gap:7px;margin-top:22px}
+.gmeta li{font-size:11.5px;color:var(--mut2);border:1px solid var(--line2);background:rgba(255,255,255,.02);border-radius:99px;padding:5px 11px;letter-spacing:-.01em}
+
+/* article */
+.art{max-width:920px;padding-top:52px;padding-bottom:8px}
+.sec{margin-bottom:54px}
+.sec h2{display:block;font-size:clamp(20px,2.2vw,27px);line-height:1.36;letter-spacing:-.04em;font-weight:800;color:#fff}
+.sec h2 .no{display:inline-block;margin-right:9px;vertical-align:2px;font-size:11.5px;font-weight:800;color:var(--red2);letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.sec h2 em{font-style:normal;color:var(--red2)}
+.sec > p{margin-top:12px;font-size:14.5px;color:var(--mut);line-height:1.82;max-width:820px}
+.sec > p + p{margin-top:9px}
+.sec > p b,.lede b{color:var(--txt);font-weight:600}
+.lnk{color:#FF8C80;border-bottom:1px solid rgba(229,55,43,.4)}
+.lnk:hover{color:#fff}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.card{border:1px solid var(--line2);border-radius:8px;background:#0C1016;padding:19px 18px 18px}
+.card .k{display:block;font-size:11.5px;color:var(--mut2);font-weight:600;letter-spacing:-.01em;line-height:1.5}
+.card b{display:block;margin-top:8px;font-size:22px;font-weight:800;color:#fff;letter-spacing:-.04em;line-height:1.22;font-variant-numeric:tabular-nums}
+.card b i{font-style:normal;font-size:.52em;color:var(--red2);margin-left:6px;font-weight:700;letter-spacing:-.02em}
+.card p{margin-top:8px;font-size:12px;color:var(--mut);line-height:1.65}
+.card.hot{border-color:rgba(229,55,43,.4);background:linear-gradient(180deg,rgba(229,55,43,.08),#0C1016 62%)}
+.card.hot b i{color:#FF8C80}
+
+/* table */
+.tbl-wrap{margin-top:18px;border:1px solid var(--line2);border-radius:8px;overflow-x:auto;background:#0C1016;-webkit-overflow-scrolling:touch}
+table.tbl{width:100%;border-collapse:collapse;min-width:600px}
+.tbl th,.tbl td{padding:12px 14px;font-size:13px;text-align:left;border-top:1px solid var(--line);letter-spacing:-.02em;vertical-align:middle}
+.tbl thead th{border-top:0;background:#0F141C;font-size:11.5px;color:var(--mut2);font-weight:700;letter-spacing:0;white-space:nowrap}
+.tbl td{color:var(--txt2)}
+.tbl td b{color:#fff;font-weight:700}
+.tbl td small{display:block;font-size:10.5px;color:var(--mut2);letter-spacing:.01em;margin-top:1px;font-variant-numeric:tabular-nums}
+.tbl th.n,.tbl td.n{text-align:right;font-variant-numeric:tabular-nums}
+.tbl td.hot{color:#FF8C80;font-weight:700}
+.tbl td.hot small{color:#9A6C65}
+.tbl tbody tr:hover{background:rgba(255,255,255,.02)}
+
+/* notes */
+.note{margin-top:16px;padding:13px 16px;border-radius:8px;border:1px solid var(--line);border-left:2px solid var(--red);background:rgba(229,55,43,.05);font-size:12.5px;color:var(--mut);line-height:1.75;letter-spacing:-.01em}
+.note b{color:var(--txt2);font-weight:700}
+.note.amber{border-left-color:var(--amber);background:rgba(216,166,75,.06)}
+
+/* steps */
+.steps{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:18px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:10px;background:var(--bg);padding:17px 20px}
+.step .no{font-size:11.5px;font-weight:800;color:var(--red2);letter-spacing:.05em;padding-top:3px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.step h4{font-size:15px;font-weight:700;color:#fff;letter-spacing:-.03em;line-height:1.45}
+.step p{margin-top:4px;font-size:13px;color:var(--mut);line-height:1.72}
+.step p b{color:var(--txt2);font-weight:700}
+
+/* lists */
+.ul{display:grid;gap:8px;margin-top:16px}
+.ul li{position:relative;padding-left:20px;font-size:13.5px;color:var(--mut);line-height:1.75;letter-spacing:-.015em}
+.ul li::before{content:"";position:absolute;left:2px;top:9px;width:8px;height:4px;border-left:2px solid var(--red2);border-bottom:2px solid var(--red2);transform:rotate(-45deg)}
+.ul li b{color:var(--txt);font-weight:700}
+
+/* formula */
+.formula{margin-top:16px;padding:16px 18px;border:1px solid var(--line2);border-radius:8px;background:#0C1016;font-size:15px;font-weight:700;color:var(--txt2);letter-spacing:-.02em;text-align:center}
+.formula b{color:#FF8C80}
+
+/* compare panels */
+.safe{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.panel{border:1px solid var(--line);border-radius:8px;padding:22px 22px 20px;background:#0C1016}
+.panel-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.panel-h h3{margin:0;font-size:16px;font-weight:800;letter-spacing:-.035em;color:var(--txt2)}
+.panel-h .mark{font-size:11px;font-weight:700;letter-spacing:0;color:var(--mut2);border:1px solid var(--line2);border-radius:4px;padding:2px 7px}
+.panel.bad{background:#0B0E14}
+.panel.bad .plist li{color:var(--mut)}
+.panel.good{background:#101519;border-color:#2C343F}
+.panel.good .panel-h{border-bottom-color:#2A323D}
+.panel.good .panel-h h3{color:#fff}
+.panel.good .mark{color:#FF8C80;border-color:rgba(229,55,43,.4);background:rgba(229,55,43,.08)}
+.plist li{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid #171D25;font-size:13px;line-height:1.62;letter-spacing:-.02em;color:var(--txt2)}
+.panel.good .plist li{border-bottom-color:#1C232C}
+.plist li:last-child{border-bottom:0;padding-bottom:0}
+.plist li b{color:#fff;font-weight:700}
+.plist .x{color:#5C6675;font-size:14px;line-height:1.4;flex:0 0 auto;width:10px}
+.plist .ck{flex:0 0 auto;width:10px;height:10px;margin-top:6px;border-left:2px solid var(--red2);border-bottom:2px solid var(--red2);transform:rotate(-45deg) translate(1px,-1px)}
+.panel .after{margin-top:15px;padding-top:13px;border-top:1px solid var(--line);font-size:12px;color:var(--mut2);line-height:1.65}
+
+/* faq */
+.qa{margin-top:18px;border-top:1px solid var(--line2)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{display:flex;align-items:flex-start;gap:12px;padding:18px 2px;cursor:pointer;list-style:none;font-size:15px;font-weight:600;color:var(--txt);letter-spacing:-.025em;line-height:1.5}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::marker{content:""}
+.qa summary:hover{color:#fff}
+.qa summary .q{font-size:11.5px;font-weight:800;color:var(--red2);flex:0 0 28px;width:28px;white-space:nowrap;padding-top:4px;font-variant-numeric:tabular-nums}
+.qa summary .pm{margin-left:auto;color:var(--mut2);flex:0 0 auto;width:13px;height:13px;position:relative;margin-top:5px}
+.qa summary .pm::before,.qa summary .pm::after{content:"";position:absolute;background:currentColor;border-radius:1px}
+.qa summary .pm::before{left:0;top:6px;width:13px;height:1.5px}
+.qa summary .pm::after{left:6px;top:0;width:1.5px;height:13px;transition:opacity .2s}
+.qa details[open] summary{color:#fff}
+.qa details[open] summary .pm::after{opacity:0}
+.qa .a{padding:0 2px 20px 40px;font-size:13.5px;color:var(--mut);line-height:1.82;max-width:720px}
+.qa .a p+p{margin-top:8px}
+
+/* related guides */
+.gl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.gl a{display:block;border:1px solid var(--line2);border-radius:8px;background:#0C1016;padding:16px 16px 15px;transition:border-color .18s,background .18s}
+.gl a:hover{border-color:var(--line3);background:#101620}
+.gl a b{display:block;font-size:13.5px;font-weight:700;color:#fff;letter-spacing:-.025em;line-height:1.45}
+.gl a span{display:block;margin-top:5px;font-size:12px;color:var(--mut2);line-height:1.6}
+.gl a i{display:inline-block;margin-top:10px;font-style:normal;font-size:11.5px;font-weight:700;color:#FF8C80}
+
+/* cta */
+.cta{max-width:920px;padding-top:8px;padding-bottom:64px}
+.cta-card{position:relative;border:1px solid #3A2E2B;border-radius:10px;background:linear-gradient(135deg,#15130F 0%,#0C1016 62%);padding:32px 30px;overflow:hidden}
+.cta-card .k{display:inline-block;padding:4px 10px;border-radius:3px;border:1px solid rgba(229,55,43,.35);background:rgba(229,55,43,.09);font-size:10.5px;font-weight:700;color:#FF8C80;letter-spacing:0}
+.cta-card h2{margin:14px 0 0;font-size:clamp(20px,2.4vw,27px);line-height:1.36;letter-spacing:-.045em;font-weight:800;color:#fff}
+.cta-card h2 em{font-style:normal;color:var(--red2)}
+.cta-card p{margin-top:10px;font-size:13.5px;color:var(--mut);line-height:1.75;max-width:640px}
+.cta-btns{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
+.cta-links{display:flex;gap:8px 16px;flex-wrap:wrap;margin-top:18px;font-size:12px;color:var(--mut2)}
+.cta-links b{color:var(--txt2);font-weight:700}
+
+/* footer */
+.ft{background:#080B10;border-top:1px solid var(--line);padding:30px 0 0}
+.ft-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-bottom:20px;border-bottom:1px solid #171D25;font-size:12px;color:#7A8492}
+.ft-nav span{font-weight:700;color:#77808D}
+.ft-nav a{color:#9AA4B2}
+.ft-nav a:hover{color:#fff}
+.ft-nav i{font-style:normal;color:#333B47}
+.ft-bot{display:flex;justify-content:space-between;gap:14px;padding:18px 0 26px;font-size:11px;color:#5C6675;flex-wrap:wrap;align-items:center}
+.ft-bot .ft-sign{color:#525C6A;letter-spacing:.05em}
+.ft-bot .ft-sign b{color:#6C7684;font-weight:700;letter-spacing:.08em}
+
+/* legal (index.html 과 동일) */
+.legal{margin:24px 0 0;padding:0 26px 22px;border:1px solid #1A222C;border-radius:8px;background:linear-gradient(180deg,#0B0F15 0%,#080B10 64%);box-shadow:inset 0 1px 0 rgba(255,255,255,.03),0 26px 50px -42px #000}
+.legal-hd{display:flex;align-items:center;gap:10px;padding:16px 0 14px;border-bottom:1px solid #161D26}
+.legal-hd .ic{flex:none;width:15px;height:15px;color:#BE463B}
+.legal-hd h4{margin:0;font-size:11.5px;font-weight:800;letter-spacing:.13em;color:#B4BECB}
+.legal-hd .hd-en{margin-left:auto;font-size:9px;font-weight:600;letter-spacing:.2em;color:#4A5462;text-transform:uppercase;white-space:nowrap}
+.legal-lead{margin:14px 0 0;font-size:11px;line-height:1.8;color:#8A95A4}
+.legal-lead b{color:#AAB4C2;font-weight:700}
+.legal-grid{display:grid;grid-template-columns:.95fr 1.25fr 1fr;margin-top:15px}
+.legal-grid>div{padding:0 22px;border-left:1px solid #161D26}
+.legal-grid>div:first-child{padding-left:0;border-left:0}
+.legal-grid>div:last-child{padding-right:0}
+.legal-grid h5{margin:0 0 8px;font-size:10px;font-weight:800;letter-spacing:.1em;color:#99A3B1}
+.legal-grid h5::before{content:"";display:inline-block;width:4px;height:4px;border-radius:1px;background:var(--red);margin-right:7px;vertical-align:2px}
+.legal-grid p{margin:0;font-size:10.5px;line-height:1.88;color:#757F8E;letter-spacing:-.002em}
+.legal-note{margin-top:17px;padding-top:14px;border-top:1px solid #161D26}
+.legal-note p{margin:0;font-size:10.5px;line-height:1.8;color:#69727F}
+.legal-note p+p{margin-top:7px}
+.legal-note b{margin-right:6px;color:#7D8797;font-weight:700}
+
+/* responsive */
+@media (max-width:860px){
+  .gnav-in{flex-wrap:wrap;padding-top:10px}
+  .gnav .btn{margin-left:auto}
+  .gnav-links{order:3;width:100%;margin:6px -4px 0;padding:0 4px 9px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+  .gnav-links::-webkit-scrollbar{display:none}
+  .gnav-links a{padding:7px 10px;font-size:13px}
+}
+@media (max-width:760px){
+  .wrap{padding:0 18px}
+  .art{padding-top:38px}
+  .sec{margin-bottom:42px}
+  .ghero{padding:28px 0 32px}
+  .cards{grid-template-columns:1fr}
+  .safe{grid-template-columns:1fr}
+  .gl{grid-template-columns:1fr}
+  .tbl th,.tbl td{padding:9px 6px;font-size:11px}
+  .tbl thead th{font-size:10px;white-space:normal;line-height:1.4}
+  .tbl td b{font-size:11px}
+  .tbl td small{font-size:9px}
+  table.tbl{min-width:0}
+  .step{grid-template-columns:40px 1fr;padding:15px 16px}
+  .step .no{font-size:11px}
+  .qa summary{font-size:14px;padding:16px 2px}
+  .qa .a{font-size:13px}
+  .cta-card{padding:24px 20px}
+  .legal{padding:0 18px 18px;margin-top:20px}
+  .legal-hd{padding:14px 0 12px}
+  .legal-hd .hd-en{display:none}
+  .legal-lead{font-size:10.5px;margin-top:12px}
+  .legal-grid{grid-template-columns:1fr;margin-top:13px}
+  .legal-grid>div{padding:13px 0 0;margin-top:13px;border-left:0;border-top:1px solid #141B23}
+  .legal-grid>div:first-child{padding-top:0;margin-top:0;border-top:0}
+  .legal-note{margin-top:15px;padding-top:13px}
+}
+@media (max-width:400px){
+  .step{grid-template-columns:1fr;gap:2px}
+  .card b{font-size:20px}
+}
+</style>
+</head>
+<body>
+<header class="gnav">
+  <div class="wrap gnav-in">
+    <a class="logo" href="index.html" aria-label="이지스퀘어 홈">
+      <img class="logo-mark" src="logo-mark.png" alt="" width="224" height="215">
+      <span class="logo-txt">이지스퀘어<em>EZ스퀘어</em></span>
+    </a>
+    <nav class="gnav-links" aria-label="가이드 메뉴">
+      <a href="index.html">홈</a>
+      <a href="guide-margin.html">증거금 구조</a>
+      <a href="guide-mt5.html" class="on" aria-current="page">MT5 설치</a>
+      <a href="guide-symbols.html">종목 안내</a>
+      <a href="guide-faq.html">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="https://ezs2mt5.com/#apply-form">상담 신청</a>
+  </div>
+</header>
+<nav class="crumb wrap" aria-label="현재 위치">
+  <a href="index.html">홈</a><span aria-hidden="true">›</span><strong>MT5 설치</strong>
+</nav>
+<section class="ghero" aria-labelledby="page-title">
+  <div class="wrap">
+    <span class="kicker">가이드 02 · MT5 설치·모의투자</span>
+    <h1 id="page-title">이지스퀘어(EZ스퀘어) <em>MT5 설치</em>·모의투자 시작 가이드</h1>
+    <p class="lede">MetaTrader 5(MT5)는 PC(HTS)와 모바일(MTS) 모두 공식 프로그램으로 설치합니다. 가입 상담부터 계좌 개설, 설치·로그인, 차트 세팅, 모의투자, 첫 0.01계약 주문까지 순서대로 정리했습니다.</p>
+    <ul class="gmeta">
+      <li>PC(HTS) · 모바일(MTS)</li>
+      <li>공식 배포 MetaTrader 5</li>
+      <li>설치·세팅 원격 지원</li>
+    </ul>
+  </div>
+</section>
+<main id="main">
+<article class="wrap art">
+<section class="sec" aria-labelledby="s1">
+  <h2 id="s1"><span class="no">01</span>시작부터 첫 주문까지 <em>네 단계</em></h2>
+  <p>이지스퀘어(EZ스퀘어)의 1:1 케어는 순서가 늘 같습니다. <b>모의투자로 먼저 연습하고, 0.01계약 소액으로 시작하고, 진입 전에 손절부터 세팅</b>합니다.</p>
+  <div class="steps">
+    <div class="step"><span class="no">A · 01</span><div><h4>1분 무료 가입상담</h4><p>어려운 용어 없이 궁금한 점부터 편하게 물어보세요. 예산과 경험에 맞춰 무리 없는 계약 수를 함께 정합니다. 카카오톡·상담 신청 어느 쪽이든 24시간 접수합니다.</p></div></div>
+    <div class="step"><span class="no">B · 02</span><div><h4>계좌 개설 &amp; MT5 설치 지원</h4><p>가입 링크·준비 서류 안내부터 PC·모바일 MT5 설치, 로그인까지 원격 접속·화면 공유로 도와드립니다.</p></div></div>
+    <div class="step"><span class="no">C · 03</span><div><h4>차트·주문 화면 1:1 세팅</h4><p>나스닥100(NAS100)·항셍(HSI)·WTI 오일(USOIL) 차트를 띄우고, 진입 전에 손절 폭과 계약 수를 먼저 정해 두는 세팅까지 함께합니다.</p></div></div>
+    <div class="step"><span class="no">Z · 04</span><div><h4>모의투자 후 실전 동행</h4><p>주문·손절·청산을 충분히 연습한 뒤 0.01계약으로 실전을 시작합니다. 첫 주문부터 청산까지 옆에서 체크합니다.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="s2">
+  <h2 id="s2"><span class="no">02</span>PC(HTS) <em>MetaTrader 5 설치</em></h2>
+  <p>PC에서는 HTS 버전 MetaTrader 5를 설치합니다. 공식 다운로드 페이지에서 받는 것이 가장 안전합니다.</p>
+  <div class="steps">
+    <div class="step"><span class="no">01</span><div><h4>공식 다운로드 페이지에서 설치 파일 받기</h4><p><a class="lnk" href="https://www.metatrader5.com/en/download" target="_blank" rel="noopener noreferrer">metatrader5.com/en/download</a>에서 MetaTrader 5 설치 파일을 내려받습니다. 출처를 알 수 없는 HTS 프로그램을 메신저로 받는 경우는 정식 경로가 아닙니다.</p></div></div>
+    <div class="step"><span class="no">02</span><div><h4>설치 실행</h4><p>설치 파일을 실행하고 화면 안내에 따라 설치를 마칩니다.</p></div></div>
+    <div class="step"><span class="no">03</span><div><h4>로그인</h4><p>MT5를 실행하고 계좌 개설 시 안내받은 계좌 번호와 비밀번호로 로그인합니다. 서버·계좌 정보는 개설 안내에 따라 입력합니다.</p></div></div>
+    <div class="step"><span class="no">04</span><div><h4>종목 차트 열기</h4><p>시세 창에서 나스닥100(NAS100)·항셍(HSI)·WTI 오일(USOIL)을 찾아 더블클릭하면 차트가 열립니다. 로그인이나 접속이 안 되면 매니저가 원격으로 함께 확인합니다.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="s3">
+  <h2 id="s3"><span class="no">03</span>모바일(MTS) <em>MetaTrader 5 설치</em></h2>
+  <p>PC와 모바일(MTS)을 함께 지원합니다. 외출 중에도 같은 계좌와 종목을 모바일에서 확인할 수 있습니다.</p>
+  <div class="steps">
+    <div class="step"><span class="no">01</span><div><h4>공식 앱 설치</h4><p>모바일 앱스토어에서 공식 MetaTrader 5 앱을 설치합니다.</p></div></div>
+    <div class="step"><span class="no">02</span><div><h4>계좌 로그인</h4><p>계좌 번호와 비밀번호로 로그인하고 시세 탭에서 NAS100·HSI·USOIL을 검색해 차트를 띄웁니다.</p></div></div>
+    <div class="step"><span class="no">03</span><div><h4>내 화면으로 저장</h4><p>원하는 종목과 차트를 저장해 두면 다음에 켤 때도 그대로 열립니다. 차트 템플릿과 보조지표 세팅은 매니저가 원격·화면 공유로 적용을 도와드립니다.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="s4">
+  <h2 id="s4"><span class="no">04</span>차트·주문 화면 <em>1:1 세팅</em></h2>
+  <p>계좌만 열면 끝이 아닙니다. 보기 편한 차트가 있어야 진입과 손절 판단이 빨라집니다.</p>
+  <ul class="ul">
+    <li><b>나스닥100·항셍·WTI 오일 차트</b> — 보고 싶은 종목을 한 화면에 띄웁니다.</li>
+    <li><b>손절 먼저 세팅</b> — 진입 전에 손절 폭과 계약 수를 먼저 정해 두는 주문 화면을 만듭니다.</li>
+    <li><b>내 화면으로 저장</b> — 다음에 켜도 그대로 열리는 차트 템플릿으로 저장합니다.</li>
+    <li><b>1분·5분 차트 템플릿</b> — 실전 단타 플랜에서는 진입·청산 기준을 표시한 단타용 템플릿과 포지션 크기 계산 시트를 제공합니다.</li>
+    <li><b>검증된 보조지표 세팅</b> — 검증된 차트 템플릿과 보조지표 구성을 그대로 받아 시작합니다.</li>
+  </ul>
+</section>
+
+<section class="sec" aria-labelledby="s5">
+  <h2 id="s5"><span class="no">05</span>모의투자로 <em>주문·손절·청산 연습</em></h2>
+  <p>실전 전에는 모의투자로 주문·손절·청산을 충분히 연습합니다. 소액 입문 플랜은 <b>모의투자 2주 세팅</b> 후 실전으로 넘어가는 구성을 기본으로 안내합니다. 모의투자에서 해 볼 것은 세 가지입니다.</p>
+  <div class="cards">
+    <div class="card"><span class="k">연습 01</span><b>0.01계약 주문</b><p>최소 주문 단위로 시장가·예약 주문을 넣어 봅니다.</p></div>
+    <div class="card"><span class="k">연습 02</span><b>손절 설정</b><p>진입과 동시에 손절가를 넣고, 손절이 걸린 것인지 거래 탭에서 확인합니다.</p></div>
+    <div class="card"><span class="k">연습 03</span><b>청산</b><p>이익실현과 손절, 수동 청산의 차이를 직접 경험합니다.</p></div>
+  </div>
+  <div class="note">모의투자는 실제 돈이 나가지 않으므로, 손절 위치와 계약 수 감각을 익히는 데 시간을 충분히 쓰는 것이 좋습니다. 충분해졌다고 느껴질 때 0.01계약 실전으로 넘어갑니다.</div>
+</section>
+
+<section class="sec" aria-labelledby="s6">
+  <h2 id="s6"><span class="no">06</span>0.01계약 주문·손절 설정 <em>5단계</em></h2>
+  <div class="steps">
+    <div class="step"><span class="no">01</span><div><h4>종목 차트 열기</h4><p>NAS100(나스닥100) · HSI(항셍) · USOIL(WTI 오일) 중 주문할 종목의 차트를 띄웁니다.</p></div></div>
+    <div class="step"><span class="no">02</span><div><h4>새 주문 창 열기</h4><p>차트에서 마우스 오른쪽 버튼을 눌러 <b>새 주문</b>을 선택하거나, 상단 도구 모음의 새 주문 버튼을 누릅니다.</p></div></div>
+    <div class="step"><span class="no">03</span><div><h4>거래량(계약 수)에 0.01 입력</h4><p>최소 주문 단위는 0.01계약입니다. 0.01계약 증거금은 나스닥100·WTI 오일 $10(13,430원), 항셍 $14(18,802원) 수준입니다. (2026.11.26 기준 · 환율 1,343원/USD)</p></div></div>
+    <div class="step"><span class="no">04</span><div><h4>손절가(Stop Loss) 입력</h4><p>진입 전에 정해 둔 손절 가격을 주문 창의 손절가 칸에 입력합니다. 손절 폭과 계약 수는 주문 전에 먼저 정합니다.</p></div></div>
+    <div class="step"><span class="no">05</span><div><h4>주문 보내고 손절 확인</h4><p>주문이 체결되면 거래 탭에서 포지션과 손절가가 걸려 있는지 확인합니다. 첫 실전 주문은 매니저가 화면을 같이 보며 동행합니다.</p></div></div>
+  </div>
+  <div class="note">시장가·예약 주문, 손절·이익실현 입력 위치 등 화면의 이름은 MT5 버전과 언어 설정에 따라 조금 다를 수 있습니다. 헷갈리면 주문을 넣기 전에 카카오톡 1:1 상담으로 물어보세요.</div>
+</section>
+
+<section class="sec" aria-labelledby="s7">
+  <h2 id="s7"><span class="no">07</span>막히면 <em>바로 문의</em></h2>
+  <div class="cards">
+    <div class="card hot"><span class="k">카카오톡 1:1 상담 · 24시간 접수</span><b>카카오톡 ID<i>ezs2</i></b><p>카카오톡 ID ezs2로 문의할 수 있습니다. 남겨 주신 연락처로 영업일 기준 24시간 내 전담 매니저가 연락드립니다.</p></div>
+    <div class="card"><span class="k">문자 전용</span><b>010-5673-3731<i>전화 불가</i></b><p>문자로 문의를 남겨 주세요. 통화는 지원하지 않습니다.</p></div>
+    <div class="card"><span class="k">상담 신청서</span><b>ezs2mt5.com<i>#apply-form</i></b><p>이름·연락처와 원하는 연락 방식(문자/전화)을 남기면 됩니다.</p></div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="related">
+  <h2 id="related"><span class="no">다음</span>함께 보면 좋은 가이드</h2>
+  <div class="gl">
+    <a href="guide-margin.html"><b>증거금 구조 가이드</b><span>국내 증권사 vs 이지스퀘어 1계약·0.01계약 비교, 30만 원 계좌 여유 증거금 예시</span><i>보기 →</i></a>
+    <a href="guide-symbols.html"><b>종목 안내 가이드</b><span>나스닥100·항셍·WTI 거래 시간·증거금·틱 가치·환율 유의사항</span><i>보기 →</i></a>
+    <a href="guide-faq.html"><b>자주 묻는 질문 · 불법 대여업체 구분법</b><span>수수료·증거금·거래 시간·가입 크레딧·입금 이벤트 13문항</span><i>보기 →</i></a>
+  </div>
+</section>
+</article>
+<section class="cta wrap" aria-label="상담 안내">
+  <div class="cta-card">
+    <span class="k">신규 회원 이벤트</span>
+    <h2>내 예산으로 몇 계약이 적당할지, <em>1:1 상담</em>으로 확인하세요</h2>
+    <p>상담 신청 한 번이면 이벤트 안내부터 계좌 개설·모의투자 세팅까지 이어서 안내드립니다. 가입 크레딧 $100과 입금 이벤트는 조건 충족 시 지급되며, 세부 조건은 상담 시 안내드립니다.</p>
+    <div class="cta-btns">
+      <a class="btn btn-primary" href="https://ezs2mt5.com/#apply-form">상담 신청하고 $100 확인하기</a>
+      <a class="btn btn-ghost" href="https://ezs2mt5.com/#calc">증거금 계산기 열기</a>
+      <a class="btn btn-ghost" href="https://open.kakao.com/o/sqzNympg" target="_blank" rel="noopener noreferrer">카카오톡 1:1 상담</a>
+    </div>
+    <div class="cta-links">
+      <span>카카오톡 ID <b>ezs2</b></span>
+      <span>문자 전용 <b>010-5673-3731</b> (전화 불가)</span>
+      <span>영업일 기준 24시간 내 연락</span>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-nav">
+      <span>가이드</span>
+      <a href="guide-margin.html">증거금 구조</a><i aria-hidden="true">·</i>
+      <a href="guide-mt5.html">MT5 설치</a><i aria-hidden="true">·</i>
+      <a href="guide-symbols.html">종목 안내</a><i aria-hidden="true">·</i>
+      <a href="guide-faq.html">FAQ</a><i aria-hidden="true">·</i>
+      <a href="https://ezs2mt5.com/">홈페이지</a>
+    </div>
+    <div class="legal">
+      <div class="legal-hd">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.6 2.6 20.4h18.8L12 3.6Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v4.9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.5" r="1.05" fill="currentColor"/></svg>
+        <h4>법적 고지 · 면책조항</h4>
+        <span class="hd-en">Legal notice · Risk disclosure</span>
+      </div>
+      <p class="legal-lead">면책조항: <b>EZ SQUARE</b>는 <b>EZ SQUARE TECH LLC</b>를 포함한 그룹사의 상호입니다.</p>
+      <div class="legal-grid">
+        <div>
+          <h5>법인 정보</h5>
+          <p>EZ SQUARE TECH LLC는 해외선물 정보·서비스 안내를 제공하는 법인입니다.</p>
+        </div>
+        <div>
+          <h5>위험 경고</h5>
+          <p>장외 파생상품은 복잡한 상품이며 레버리지로 인해 초기 투자금보다 훨씬 더 많은 손실을 입을 위험이 높습니다. 상품의 작동 방식을 이해하고 있는지, 자본에 대한 높은 수준의 위험을 감수할 여유가 있는지 고려해야 합니다. 장외 파생상품 투자는 상당한 위험을 수반하며 모든 투자자에게 적합하지 않습니다. 파생상품을 취득할 때 귀하는 기초 금융자산에 대한 자격·권리 또는 의무가 없습니다.</p>
+        </div>
+        <div>
+          <h5>면책·자문 고지</h5>
+          <p>EZ SQUARE는 재정 자문이 아니며, 모든 서비스는 실행만을 기준으로 제공됩니다. 정보는 일반적인 성격을 가지며 귀하의 재정적 목표, 필요 또는 개인적 상황을 고려하지 않습니다. 귀하는 EZ SQUARE 제품이나 서비스를 신청하기 전에 이 문서를 읽고 이해해야 하며, 필요에 따라 독립적인 전문가의 조언을 받아야 합니다.</p>
+        </div>
+      </div>
+      <div class="legal-note">
+        <p><b>이용 제한</b>EZ SQUARE 서비스는 미국, 키프로스, 이스라엘에서는 사용할 수 없으며, 현지 법률에 의해 금지된 모든 국가에서도 사용할 수 없습니다.</p>
+        <p><b>추가 안내</b>과거의 성과나 예시 수익률은 미래의 수익을 보장하지 않으며, 원금 전액을 포함한 손실이 발생할 수 있습니다. 본 페이지의 수수료·증거금·이벤트 조건은 변동될 수 있고, 실제 적용 조건은 계좌 개설 시 제공되는 약관과 상담을 통해 최종 확인하시기 바랍니다. 투자 결정과 그 결과에 대한 책임은 투자자 본인에게 있습니다.</p>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <span>© 2026 EZ SQUARE TECH LLC. All rights reserved.</span>
+      <span class="ft-sign">이지스퀘어 <b>EZSQUARE</b></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
